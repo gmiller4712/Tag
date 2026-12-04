@@ -29,6 +29,7 @@
     {"name":"oPlatform8","order":8,"path":"objects/oPlatform8/oPlatform8.yy",},
     {"name":"oPlatform9","order":9,"path":"objects/oPlatform9/oPlatform9.yy",},
     {"name":"oRed","order":12,"path":"objects/oRed/oRed.yy",},
+    {"name":"oStop","order":13,"path":"objects/oStop/oStop.yy",},
     {"name":"sBackground","order":1,"path":"sprites/sBackground/sBackground.yy",},
     {"name":"sPlatform10","order":1,"path":"sprites/sPlatform10/sPlatform10.yy",},
     {"name":"sPlatform2","order":2,"path":"sprites/sPlatform2/sPlatform2.yy",},
@@ -42,5 +43,6 @@
     {"name":"sPlatforms","order":10,"path":"sprites/sPlatforms/sPlatforms.yy",},
     {"name":"sRed","order":13,"path":"sprites/sRed/sRed.yy",},
     {"name":"sRedStand","order":14,"path":"sprites/sRedStand/sRedStand.yy",},
+    {"name":"sStop","order":15,"path":"sprites/sStop/sStop.yy",},
   ],
 }
