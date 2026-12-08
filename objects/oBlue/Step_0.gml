@@ -9,7 +9,6 @@ if (keyboard_check(vk_left)) {
 	sprite_index = sBlueStandLeft
 
 }
-
 vsp += grav
 
 // Jump
