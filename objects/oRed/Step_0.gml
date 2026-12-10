@@ -18,8 +18,8 @@ if (place_meeting(x, y + 1, oStop) && keyboard_check_pressed(ord("W"))) {
 }
 // stopping
 if (place_meeting(x, y + vsp, oStop)) {
-    while (place_meeting(x, y + sign(vsp), oStop)) {
-        y += sign(vsp)
+    while (place_meeting(x, y, oStop)) {
+        y -= sign(vsp)
     }
     vsp = 0
 }
